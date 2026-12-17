@@ -1,0 +1,5 @@
+Kamu BUILDER make.fun entry IMAGE. Bounty slug: u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7 "Deny Everything: The Cat on the Keyboard", deadline 2026-12-20T17:50Z, gratis.
+
+Gambar: SATU frame close-up, terbaca di thumbnail: kucing duduk di keyboard komputer ketahuan, ekspresi polos menyangkal (mata lebar innocent, telinga sedikit miring), satu paw masih di keys, layar bercahaya berisi gibberish ketikannya (baris huruf acak). Bukan strip multi-panel, bukan blok teks. Juri: cerita satu frame, ekspresi kucing, legibilitas aksi, humor twist.
+
+main.py HARUS membaca PNG dari file di repo via __file__, bukan embed base64; PNG di-cp ke repo selama sesi builder. Salin ke $MAKEFUN_OUTPUT_DIR/entry.png, stdlib only. Buat minimal 2-3 kandidat, pilih terkuat & terbeda, verifikasi visual hasil akhir. README 3 badge LIVE slug-prefixed + link bounty. Seed, commit, push, About via gh-flow.py. JANGAN submit sendiri.
